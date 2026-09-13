@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Peiyuan Qi</rights>
   <subtitle>To Infinity and Beyond</subtitle>
   <title>Peiyuan's Blog</title>
-  <updated>2026-08-30T08:41:51.536Z</updated>
+  <updated>2026-09-13T06:50:15.883Z</updated>
+  <entry>
+    <author>
+      <name>Peiyuan Qi</name>
+    </author>
+    <category term="Topic" scheme="https://blog.peiyuanqi.me/categories/Topic/"/>
+    <category term="想法" scheme="https://blog.peiyuanqi.me/tags/%E6%83%B3%E6%B3%95/"/>
+    <category term="AI" scheme="https://blog.peiyuanqi.me/tags/AI/"/>
+    <content>
+      <![CDATA[<p>之前想做startup,但是一直觉得最大的问题是没有能说服自己的idea.</p><span id="more"></span><p>到了agent&#x2F;LLM时代,突然发现很多想法都值得一做.</p><p>一个是原来的各种壁垒其实都还没建立起来,曾经的成功领域王者都还在挣扎去建立新的墙.但是大概率他们会失败.</p><p>于是机会这不就来了,值得做的想法也就多了.</p><p>新的难题就是自己能做的还是有个度,如何和别人比在一个纯比拼时间的过程中去跑赢就变得更有挑战性了.</p><p>优势还是有的,甚至是很明显的.但是一个人虽然可以靠agents放大自己的能力,但是目前来看终究还是有个最高限度呐.</p><p>希望能够通过<a href="https://github.com/PeiyuanQi/scv">scv</a>这个项目很快解决一下了. :D</p>]]>
+    </content>
+    <id>https://blog.peiyuanqi.me/2026/09/12/thoughts-81/</id>
+    <link href="https://blog.peiyuanqi.me/2026/09/12/thoughts-81/"/>
+    <published>2026-09-13T06:41:51.000Z</published>
+    <summary>
+      <![CDATA[<p>之前想做startup,但是一直觉得最大的问题是没有能说服自己的idea.</p>]]>
+    </summary>
+    <title>想法#81 blocker不存在了</title>
+    <updated>2026-09-13T06:50:15.883Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Peiyuan Qi</name>
@@ -382,25 +401,6 @@
       <![CDATA[<p>看标签就知道,这不是说区块链的事情.</p>]]>
     </summary>
     <title>想法#67 Web3已死 Web4将立</title>
-    <updated>2026-02-02T04:01:35.897Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Peiyuan Qi</name>
-    </author>
-    <category term="Topic" scheme="https://blog.peiyuanqi.me/categories/Topic/"/>
-    <category term="想法" scheme="https://blog.peiyuanqi.me/tags/%E6%83%B3%E6%B3%95/"/>
-    <category term="管理 Management" scheme="https://blog.peiyuanqi.me/tags/%E7%AE%A1%E7%90%86-Management/"/>
-    <content>
-      <![CDATA[<p>假设我们有家公司叫🐶,有家公司叫🍀.</p><span id="more"></span><p>虽然说其实工作没几年,甚至在某些老公司里,算是稚嫩,但是感觉还是有所体会,所以决定写一个新的Tag.</p><p>成功的公司有很多,但是不得不说,最出彩的几个靠的更多的,是运气,而不是他做了什么.</p><p>但是最难倒下的那几个,是看他们做了什么,而不是运气.</p><p>就像学习之能提升个人收入分布概率的最低值,而不是拉高最后的期望值一样.🫥</p><p>假设我们有家公司叫🐶,有家公司叫🍀</p><p>🐶的特点,就是巨大儿臃肿,有着无数的冗余,和对个体工作能力的不信任.目的就在于通过系统和规则,来消除个体差异化.主要是分三步走</p><ul><li>入职员工的标准化塑造</li><li>熟练员工的工作模式标准化</li><li>顶层管理的去个性化</li></ul><p>完成了以后,整个公司的目标就是生存越久越好,不求最强,但是需要“遥遥领先”.</p><p>这样的结果就是让进取个体的工作体验极差.但是公司却会活下来.之所以这条路走得通,是因为有个做的更过分的公司已经走通了,他就是🪟.</p><p>所以一直以来我都会强调,在AI竞赛中,最后🐶一定能站到最后,因为资源雄厚.这就是所谓的必然.</p><p>与之相比的就是运气.</p><p>运气这个词有点过于简单了,准确的说的话,算所谓的”机遇“,”灵感“.毕竟机会在了,如果不努力,也是兜不住的.所以就暂时省略了这个大前提.</p><p>运气决定了同样大家在努力,有的人签好了MCN能一飞冲天,有的人签了MCN被剥削到皮都不剩.诚然在信息差不存在的情况下,做出正确选择是容易的,但是很多人做选择的时候,信息差一直是巨大的.</p><p>🍀就是一家运气很好的公司.籍籍无名三十年,一朝飞上枝头做凤凰.虽然本来也是同类中的佼佼者,奈何之前的时代并不是飞鸟的时代.</p><p>任何通过运气成功的公司,需要面对的困境,和通过运气成功的人有着类似之处.无外乎如何守业,如何更进一步.诚然继续靠运气也是很好的选择.但是大家往往是不乐意于坐以待毙的.</p><p>这时候自然需要pivoting&#x2F;转向&#x2F;转型&#x2F;变形&#x2F;进化,各种各样的词.但简单来说,就是改变.</p><p>改变是个人走出舒适区,是企业放弃曾经的工作方法.这是有阻力的.个人的阻力来自于主观意愿,客观文化和社会关系的阻碍.企业,则是那丝丝缕缕的人和事.</p><p>如果改成功了,那么就是德配位.如果没成功,就是德不配位.那么自然就会遇到挫折,丢失曾经的成功,最后抑或是卧薪尝胆,东山再起,抑或是江河日下,日薄西山.但这都是之后的事情了.</p><p>所以,有什么启发呢?其实也没什么,知道就好.</p>]]>
-    </content>
-    <id>https://blog.peiyuanqi.me/2025/04/11/thoughts-66/</id>
-    <link href="https://blog.peiyuanqi.me/2025/04/11/thoughts-66/"/>
-    <published>2025-04-11T20:04:37.000Z</published>
-    <summary>
-      <![CDATA[<p>假设我们有家公司叫🐶,有家公司叫🍀.</p>]]>
-    </summary>
-    <title>想法#66 运气和必然</title>
     <updated>2026-02-02T04:01:35.897Z</updated>
   </entry>
 </feed>
