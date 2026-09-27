@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Peiyuan Qi</rights>
   <subtitle>To Infinity and Beyond</subtitle>
   <title>Peiyuan's Blog</title>
-  <updated>2026-09-13T06:50:15.883Z</updated>
+  <updated>2026-09-27T18:33:09.678Z</updated>
+  <entry>
+    <author>
+      <name>Peiyuan Qi</name>
+    </author>
+    <category term="Topic" scheme="https://blog.peiyuanqi.me/categories/Topic/"/>
+    <category term="想法" scheme="https://blog.peiyuanqi.me/tags/%E6%83%B3%E6%B3%95/"/>
+    <category term="AI" scheme="https://blog.peiyuanqi.me/tags/AI/"/>
+    <content>
+      <![CDATA[<p>最近发现,很多关于guide agent的工作,本质上就是从治理表象,变成了治理根因.</p><span id="more"></span><p>个人觉得这更靠近程朱理学.</p><p>所谓格物致知,也就是第一性原理(之前有所论述).得先搞清楚问题为什么会发生.</p><p>如何和agent大战三百回合,全靠这个所谓的存天理.</p><p>所以以后面试,替换behavior变成程朱理学和陆王心学,怕不是会有事半功倍的效果哈哈哈😂</p>]]>
+    </content>
+    <id>https://blog.peiyuanqi.me/2026/09/27/thoughts-82/</id>
+    <link href="https://blog.peiyuanqi.me/2026/09/27/thoughts-82/"/>
+    <published>2026-09-27T18:31:24.000Z</published>
+    <summary>
+      <![CDATA[<p>最近发现,很多关于guide agent的工作,本质上就是从治理表象,变成了治理根因.</p>]]>
+    </summary>
+    <title>想法#82 以后面试得考程朱理学和陆王心学</title>
+    <updated>2026-09-27T18:33:09.678Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Peiyuan Qi</name>
@@ -383,24 +402,5 @@
     </summary>
     <title>早知道7 远离无头苍蝇是对自己的救赎</title>
     <updated>2026-02-02T04:01:35.835Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Peiyuan Qi</name>
-    </author>
-    <category term="Topic" scheme="https://blog.peiyuanqi.me/categories/Topic/"/>
-    <category term="想法" scheme="https://blog.peiyuanqi.me/tags/%E6%83%B3%E6%B3%95/"/>
-    <category term="AI" scheme="https://blog.peiyuanqi.me/tags/AI/"/>
-    <content>
-      <![CDATA[<p>看标签就知道,这不是说区块链的事情.</p><span id="more"></span><p>依然记得2022年初的时候,大家都沉浸在Web3的热潮当中,那时候Florida是科技的中心,是最潮的科技圣地,大家都在疯狂挤向miami.网上公众号到处流传着走进币圈大佬最热衷的酒吧,带上冷钱包,两分钟的pitch能给你带来至少10个比特币的投资.很多人说</p><blockquote><p>web2已死 web3永生</p></blockquote><p>但是没过一年,随着SBF的倒台,区块链和web3也就退居幕后,从起高楼到楼塌了,也不过两年.</p><p>之前觉得ai的热潮也是类似,起码到去年末,机构们开始鼓吹agent经济的时候,就觉得也是强弩之末的征兆.但是最近随着MCP的流行,和A2A的热点,看起来又不太一样了.</p><p>仔细看来,MCP不就是新的API,就是新的程序化模式.一切依然还是建立在web2之上,但又是略有不同.这次和web3的区别,大概就是生产效率和对生活的影响,从可以有无 (optimization) 到了不接受就落后 (must have) 的水平了.毕竟一再强调安全性的时候,别人已经三分钟写完了稿,自己却还在咬笔杆,别人代码就是unit test全覆盖了,而拒绝LLM的人还在battle这个service有没有bandwidth写.</p><p>可以说MCP可以成为一种很新的开发模式,就和曾经热门的ios开发工程师,到firebase开发工程师,到vue开发工程师,到区块链开发工程师,现在到了Agent开发工程师.</p><p>定睛一看,还是类似的人物画像,还是类似的工作思路,还是类似的赚钱手法.</p><p>代代更新,但又代代没更新.</p><p>那就暂且叫它web4吧.虽然其实曾经也有人占用了web4的名字了.</p><p>但又有什么关系呢,毕竟apple也不是最早它叫的apple.</p><hr><p>但是丧归丧,但实际上对MCP价值还是肯定的,起码比那什么八字没有一撇的agent经济要好.</p><p>这意味着无限量的inference需求,无限量的硬件需求,无限量的能源需求,各大老板们,岂不是都乐开了花.</p><p>但是这时候,就只能希望最后节约下来的那些赋予生产力,终究有一些能被分流到解决那些终极问题上去一些吧.</p>]]>
-    </content>
-    <id>https://blog.peiyuanqi.me/2025/04/16/thoughts-67/</id>
-    <link href="https://blog.peiyuanqi.me/2025/04/16/thoughts-67/"/>
-    <published>2025-04-17T00:43:17.000Z</published>
-    <summary>
-      <![CDATA[<p>看标签就知道,这不是说区块链的事情.</p>]]>
-    </summary>
-    <title>想法#67 Web3已死 Web4将立</title>
-    <updated>2026-02-02T04:01:35.897Z</updated>
   </entry>
 </feed>
