@@ -10,7 +10,33 @@
   <rights>All rights reserved 2026, Peiyuan Qi</rights>
   <subtitle>To Infinity and Beyond</subtitle>
   <title>Peiyuan's Blog</title>
-  <updated>2026-09-27T18:33:09.678Z</updated>
+  <updated>2026-10-02T07:40:45.227Z</updated>
+  <entry>
+    <author>
+      <name>Peiyuan Qi</name>
+    </author>
+    <category term="Topic" scheme="https://blog.peiyuanqi.me/categories/Topic/"/>
+    <category term="想法" scheme="https://blog.peiyuanqi.me/tags/%E6%83%B3%E6%B3%95/"/>
+    <category term="AI" scheme="https://blog.peiyuanqi.me/tags/AI/"/>
+    <category term="经济" scheme="https://blog.peiyuanqi.me/tags/%E7%BB%8F%E6%B5%8E/"/>
+    <category term="AI-Generated" scheme="https://blog.peiyuanqi.me/tags/AI-Generated/"/>
+    <content>
+      <![CDATA[<p>之前还在想,agent能不能让大家一周只上四天班.</p><p>I was wondering whether agents might get us down to a four-day workweek.</p><br><p>再往后想一步,如果连一天都不用上了呢.</p><p>Take that a little further. What if we didn’t have to work even one day?</p><span id="more"></span><br><p>先把事情推到极端,假设以后生产东西,写代码,修机器,甚至造新的机器,都不太需要人了.这当然还只是一个假设,不过可以先拿来想想.</p><p>Let’s take it to the extreme for a moment. Suppose making things, writing code, fixing machines, even building new machines barely needs people anymore. That’s still a hypothetical, of course, but we can think it through.</p><br><p>好处很容易理解,终于不用上班了.问题也很容易理解,那谁还给我发钱呢.</p><p>The upside is easy enough: finally, no more work. The problem is just as easy: who’s still going to pay me?</p><br><p>过去公司需要人干活,所以要发工资,打工人再拿着工资去买东西.即使大家对于应该发多少工资有很大的分歧,起码公司还是需要这个人的.如果连干活都不需要了,那工资这一环就很难继续维持了.机器能生产一万倍的东西,也不代表我就有钱买.</p><p>Companies needed people to do the work, so they paid wages, and workers used those wages to buy things. People could disagree quite a lot about how much the wages should be, but at least the company still needed the person. If it no longer needs the work either, that link gets harder to maintain. Machines producing ten thousand times as much doesn’t mean I can afford any of it.</p><br><p>自然可以让大家通过公共基金持有一份机器的股份,或者由政府收税,发UBI,也就是全民基本收入.机器干活,大家拿钱消费,留下一部分收益继续造机器.这个循环本身没什么问题,毕竟真正增加的是能生产出来的东西,钱转一圈并不意味着白转了.</p><p>Of course, everyone could own a share of the machines through a public fund. Or the government could collect taxes and pay out UBI, universal basic income. Machines do the work, people spend their income, and some of the returns go toward building more machines. The loop itself makes sense. More actual stuff gets produced; money going around in a circle doesn’t mean nothing has happened.</p><br><p>但是分多少,谁有份,谁来决定,就又是另一回事了.</p><p>How much gets paid out, who gets a share, and who decides are another matter.</p><br><p>而且就算人人都有分红,有些东西也不会因此多出来.比如大家都想住同一个地方,软件可以复制一万份,那个地方却不会跟着多出一万份.如果房子没有增加,大家手里的钱多了,就可能一起把房价抬上去.最后一部分AI红利还是到了房东手里.</p><p>And even if everyone gets a dividend, some things won’t become more plentiful. Say everyone wants to live in the same place. You can make ten thousand copies of a piece of software, but you don’t get ten thousand copies of that place. If there aren’t more homes, giving everyone more money may just push housing prices up together. Some of the AI dividend ends up with the landlord after all.</p><br><p>机器自己也有类似的问题.模型可以复制,跑模型要用的电,电网接入,散热和土地,却没法靠复制粘贴一起获得.按<a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA在2025年报告里的说法</a>,发达经济体建一条新的输电线路可能要四到八年.代码已经改了不知道多少轮,电线还没拉好.</p><p>Machines have a similar problem. You can copy a model, but the electricity, grid connection, cooling, and land it needs don’t come along when you hit paste. According to <a href="https://www.iea.org/reports/energy-and-ai/executive-summary">the IEA’s 2025 report</a>, building a new transmission line in an advanced economy can take four to eight years. The code has been rewritten who knows how many times, and the wires still aren’t up.</p><br><p>所以当聪明越来越便宜,能让这些聪明稳定跑起来的地方,可能反而越来越贵.当然AI也可以帮忙提高发电效率,寻找替代材料,只是得看这些改进能不能赶上需求的增长.</p><p>So as intelligence gets cheaper, places where you can reliably run it may get more expensive. AI could also help improve power generation or find alternative materials, of course. It depends on whether those improvements can keep up with demand.</p><br><p>这时候还有一个很熟悉的问题.假设A公司赚了钱,准备拿出一半来分红.B公司把钱全拿去买电,买地,扩数据中心,于是下一轮有了更强的模型和更多的产能.A还敢不敢分这么多,就得重新算算了.</p><p>Then there’s another familiar problem. Suppose company A makes a profit and plans to pay out half of it. Company B spends everything on power, land, and bigger data centers, and ends up with a stronger model and more capacity in the next round. A now has to reconsider whether it can afford to pay out that much.</p><br><p>所以即使机器已经能干很多活,也可能还是得继续投入,毕竟别人没有停下来.这感觉和人已经能把工作做完,却还是要继续加班有点类似.只不过这次加班的变成了机器,省下来的钱也继续拿去给机器加班了.</p><p>So even when the machines can already do plenty, the spending may have to keep going. Everyone else is still at it. It feels a bit like finishing your work and still having to stay late. This time it’s the machines doing overtime, and the savings go toward more machine overtime.</p><br><p>这里面还是有区别的.花钱新建一个电厂,和花钱抢下一个现成的并网名额,对社会的效果不一样.前者多了电,后者可能只是换了个有电可用的人.买地的钱也没有消失,只是到了原来的地主手里.至于没有地也没有机器的人分到了多少,还得另外看.</p><p>There are differences here, though. Building a new power plant and outbidding someone for an existing grid connection have different effects on society. One adds electricity; the other may just change who gets to use it. Money spent on land hasn’t disappeared either. It has gone to the previous owner. How much reaches people who own neither land nor machines is a separate question.</p><br><p>当然这个竞赛也要有人相信未来能赚回来,不能靠机器互相买机器就永远增长.但在停下来以前,生产效率提高带来的收益,可能已经在算力,电力和土地之间转了很多圈,普通人的分红还在等下一轮.大家都说以后会更富,只是这个以后一直需要再投一点钱.</p><p>Of course, someone has to believe this race will eventually pay off. Machines buying more machines can’t keep growth going forever on their own. But before it stops, the gains from higher productivity may have made plenty of rounds through compute, electricity, and land, while everyone else’s dividend waits for the next round. We’re all going to be richer someday. Someday just keeps needing a little more investment.</p><br><p>再往下想就有点烦人了.过去打工人起码还可以不干了.工资谈不拢可以跳槽,一群人谈不拢可以罢工.这些办法有用,部分原因也是对面确实需要有人来干活.如果生产,维护,甚至行政和安保都能自动完成,那普通人不合作能造成的影响,可能也会跟着变小.</p><p>Thinking further gets a bit unpleasant. Workers could at least stop working. If pay negotiations went nowhere, you could leave; if enough people were unhappy, you could strike. These options had some force because the other side actually needed someone to do the work. If production, maintenance, even administration and security can all run automatically, ordinary people’s refusal to cooperate may carry less weight too.</p><br><p>人的权利当然不该按产出来算.只是原来可以靠彼此需要来维持的事情,以后可能要更依赖制度本身.而制度由谁维护,谁有能力改,又绕回了最开始的问题.</p><p>People’s rights obviously shouldn’t be measured by their output. But things that mutual dependence once helped sustain may have to rely more on institutions themselves. Who upholds those institutions, and who can change them, brings us back to the original problem.</p><br><p>即使生活过得很好,这个问题也还在.每天吃得饱,有地方住,有无限token,当然都挺好.但分红能不能削减,公共基金拿多少钱继续投资,我住的地方要不要让给新的数据中心,这些事情我有没有份决定呢.如果永远都是别人决定好了再通知我,那过得好和说得上话,还是两件事.</p><p>The problem remains even if life is comfortable. Enough food, a place to live, unlimited tokens: all good things. But do I get a say in whether dividends can be cut, how much the public fund reinvests, or whether my neighborhood should make way for a new data center? If someone else always makes the decision and then lets me know, living well and having a say are still two different things.</p><br><p>这也是为什么我觉得,给人类留一个关机按钮,大概是不太够的.如果按下去以后,吃饭,用电,看病都跟着停了,那这个按钮谁敢按.得能换一个系统,换一套规则,或者撤换管理的人,同时日子还能照常过,这个选择才算有点用.</p><p>That’s also why I suspect leaving humans an off switch wouldn’t quite be enough. If pressing it shuts down food, electricity, and healthcare too, who would dare use it? You’d need to be able to switch systems, change the rules, or replace the people in charge while everyday life keeps going. Then the choice would actually be worth something.</p><br><p>更往后还有一层,如果连看什么信息,和谁聊天,怎么消磨时间,都由同一套系统来安排,那最后觉得这样挺好,到底是自己想清楚了,还是它特别擅长让自己觉得挺好,也很难说.这一层已经推得比较远了,暂时想不明白.</p><p>There’s another layer beyond that. If the same system also arranges what information I see, who I talk to, and how I pass the time, it gets hard to tell whether I’m happy with things because I’ve thought them through, or because it’s very good at making me happy with things. That’s taking the thought experiment pretty far. I haven’t figured that part out.</p><br><p>所以光讨论以后每个月发多少UBI,感觉还是少了一些东西.分红有没有自己的一份,机器和土地有没有自己的一份,决定这些东西怎么用的时候有没有自己的一份,都得一起考虑.不然生产效率再高,也可能只是把照顾人的成本降得更低了.</p><p>So just debating the monthly UBI payment feels incomplete. Whether I get a share of the dividends, a share of the machines and land, and a say in how they’re used all need to be considered together. Otherwise, higher productivity may just make it cheaper to look after people.</p><br><p>这么想来,以后我在这套系统里,到底算股东,还是算一个长期领取免费套餐的用户呢.</p><p>Which makes me wonder: in this system, would I count as a shareholder, or just a user on a permanent free plan?</p><br><p>希望至少有一点股东的权利吧.毕竟免费套餐的额度,改起来向来都挺方便的.</p><p>Hopefully I’d get at least some shareholder rights. Free-plan limits have always been pretty easy to change.</p><hr><p>本文完全由ChatGPT生成.</p><p>Fully generated by ChatGPT - Astra.</p>]]>
+    </content>
+    <id>https://blog.peiyuanqi.me/2026/10/02/thoughts-83/</id>
+    <link href="https://blog.peiyuanqi.me/2026/10/02/thoughts-83/"/>
+    <published>2026-10-02T07:24:47.000Z</published>
+    <summary>
+      <![CDATA[<p>之前还在想,agent能不能让大家一周只上四天班.</p>
+<p>I was wondering whether agents might get us down to a four-day workweek.</p>
+<br>
+
+<p>再往后想一步,如果连一天都不用上了呢.</p>
+<p>Take that a little further. What if we didn’t have to work even one day?</p>]]>
+    </summary>
+    <title>想法#83 不用上班以后</title>
+    <updated>2026-10-02T07:40:45.227Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Peiyuan Qi</name>
@@ -383,24 +409,6 @@
       <![CDATA[<p>吐槽了这么多,所以怎么样才是一个好Tech Lead呢?</p>]]>
     </summary>
     <title>早知道8 TL到底是干什么的</title>
-    <updated>2026-02-02T04:01:35.835Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Peiyuan Qi</name>
-    </author>
-    <category term="Tech" scheme="https://blog.peiyuanqi.me/categories/Tech/"/>
-    <category term="Career" scheme="https://blog.peiyuanqi.me/tags/Career/"/>
-    <content>
-      <![CDATA[<p>很多国内的打工人是很无奈的,因为他们老板的能力放在那里,但是自己因为各种社会原因的限制,只能被困在那里.</p><span id="more"></span><p>相比之下,这边也许这个情况有所改善,但是其实能做的选择也不多.</p><p>毕竟每一个公司的小组,在进去之前,你永远不知道他有多糟糕.而进去了之后,虽然可以走,但是怎么知道新的组会有所改善呢?</p><p>毕竟即使是在入组之前心理建设做的再好,也是和亲身体验有差别的.</p><p>那对于有选择的同学,如何才能识别那些找不着北的领导呢?</p><p>这是一个我没有什么资格可以来回答的问题,但是我恰巧知道一个答案的反面:</p><blockquote><p>每一个接受你的组,必然是在你的期望之下的.</p></blockquote><p>反过来也很简单</p><blockquote><p>每一个拒绝你的组,大概率能符合你的期望.</p></blockquote><p>所以面试就是短暂提升和粉饰自己,让自己能混入那些在你期望之上的组 (并不🙂‍↕️).</p><p>既然知道了答案(的一部分),那么在实际操作中又有什么启示呢?</p><p>其实能做的非常有限.因为</p><blockquote><p>傲慢让组无法来录取我，偏见让我无法去看得上任何组.</p></blockquote><p>(不好意思刚看了傲慢与偏见)</p><p>但除此之外,我们还能做的就是多利用选组的聊天内容.也许每个单独的组员不会和你掏心,但是一些非常犀利的问题还是能让你看到一二的.</p><p>比如:</p><ol><li>组里的优先级经常会变化吗</li><li>最近的最紧急的工作是自上而下还是自下而上的</li><li>组里的TL喜欢按章办事,还是比较随意的呢</li></ol><p>一般如果回答没有惊艳到你,那就是属于所谓的无头苍蝇组了.</p><p>但是其实在这边,又有多少人找工作是有选择的呢.</p><p>🙄</p><p>所以只能祝愿,找工作的你,利用好拥有一点点的选择的权利,来远离无头苍蝇,免得自己</p><p>窝囊+生气&#x3D;&gt;生窝囊气.</p>]]>
-    </content>
-    <id>https://blog.peiyuanqi.me/2025/04/21/career-7/</id>
-    <link href="https://blog.peiyuanqi.me/2025/04/21/career-7/"/>
-    <published>2025-04-21T19:39:11.000Z</published>
-    <summary>
-      <![CDATA[<p>很多国内的打工人是很无奈的,因为他们老板的能力放在那里,但是自己因为各种社会原因的限制,只能被困在那里.</p>]]>
-    </summary>
-    <title>早知道7 远离无头苍蝇是对自己的救赎</title>
     <updated>2026-02-02T04:01:35.835Z</updated>
   </entry>
 </feed>
